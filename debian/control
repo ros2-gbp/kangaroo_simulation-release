@@ -1,0 +1,12 @@
+Source: ros-humble-kangaroo-simulation
+Section: misc
+Priority: optional
+Maintainer: "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>
+Build-Depends: debhelper (>= 9.0.0), ros-humble-ament-cmake, ros-humble-ros-workspace
+Homepage: https://index.ros.org/p/kangaroo_simulation/#humble
+Standards-Version: 3.9.2
+
+Package: ros-humble-kangaroo-simulation
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-humble-kangaroo-mujoco, ros-humble-ros-workspace
+Description: The kangaroo_simulation metapackage

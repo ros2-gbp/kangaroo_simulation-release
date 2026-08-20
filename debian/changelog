@@ -1,0 +1,83 @@
+ros-humble-kangaroo-simulation (2.7.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Thu, 20 Aug 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.6.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Sun, 05 Jul 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.6.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Fri, 03 Jul 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.5.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Wed, 01 Jul 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.5.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Fri, 26 Jun 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.4.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Tue, 23 Jun 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.3.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Sun, 21 Jun 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.2.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Tue, 09 Jun 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.2.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Tue, 09 Jun 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.1.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Thu, 23 Apr 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.1.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Wed, 25 Feb 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.0.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Wed, 11 Feb 2026 00:00:00 -0000
+
+ros-humble-kangaroo-simulation (2.0.0-1jammy) jammy; urgency=high
+
+  * updated metadata
+  * set package version to 2.0.0 for first release ros2
+  * update package metadata
+  * created kangaroo simulation metapackage
+  * Contributors: sergiacosta
+
+ -- "Sergi de las Muelas" <sergi.acosta@pal-robotics.com>  Wed, 04 Feb 2026 00:00:00 -0000
+
+
